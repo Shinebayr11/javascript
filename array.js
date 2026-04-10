@@ -135,34 +135,90 @@
 // console.log(sum / ages.length);
 // console.log(ih, baga);
 
-let ages = [
-  28, 36, 30, 32, 23, 41, 38, 21, 36, 22, 23, 23, 22, 22, 21, 44, 25, 24,
+// let ages = [
+//   28, 36, 30, 32, 23, 41, 38, 21, 36, 22, 23, 23, 22, 22, 21, 44, 25, 24,
+// ];
+// let nas25 = 0;
+// let nas20 = 0;
+// let nas30 = 0;
+// let nas40 = 0;
+// let dundaj20 = 0;
+// let dundaj30 = 0;
+// for (let i = 0; i < ages.length; i++) {
+//   if (ages[i] > 25) {
+//     nas25++;
+//   }
+//   if (20 <= ages[i] && 30 > ages[i]) {
+//     dundaj20 += ages[i];
+//     nas20++;
+//   }
+//   if (30 <= ages[i] && 40 > ages[i]) {
+//     dundaj30 += ages[i];
+//     nas30++;
+//   }
+//   if (40 < ages[i]) {
+//     nas40++;
+//   }
+// }
+// console.log(nas25 + " hun " + " 25 aas deesh nastai ");
+// console.log(nas20 + " hun " + " 20-29 nastai ");
+// console.log(nas30 + " hun " + " 30-39 nastai ");
+// console.log(nas40 + " hun " + " 40-oos deesh nastai ");
+// console.log("20-29 nasnii dundaj nas " + (dundaj20 / nas20).toFixed(0));
+// console.log("30-39 nasnii dundaj nas " + (dundaj30 / nas30).toFixed(0));
+
+// 4/10
+
+let a = [
+  "Чингүн",
+  "Lkhagvasuren",
+  "Ууганбаяр",
+  "Наргис",
+  "Билэгүүдэй",
+  "Шинэбаяр",
+  "Золбаяр",
+  "Жавхлан",
+  "Балжинням",
+  "Хатанбаатар",
+  "Батбаяр",
+  "Төгсбилэг",
+  "Баярмаа",
+  "Булганбат",
+  "Мягмарсүрэн",
+  "НандинЭрдэнэ",
+  "Бямбасайхан",
+  "Нандин-Эрдэнэ",
+  "Цэнгүүн",
+  "Отгонжаргал",
+  "Оюунэрдэнэ",
+  "Лхагвадорж",
+  "мягмарсүрэн",
+  "Өсөхбаяр",
 ];
-let nas25 = 0;
-let nas20 = 0;
-let nas30 = 0;
-let nas40 = 0;
-let dundaj20 = 0;
-let dundaj30 = 0;
-for (let i = 0; i < ages.length; i++) {
-  if (ages[i] > 25) {
-    nas25++;
-  }
-  if (20 <= ages[i] && 30 > ages[i]) {
-    dundaj20 += ages[i];
-    nas20++;
-  }
-  if (30 <= ages[i] && 40 > ages[i]) {
-    dundaj30 += ages[i];
-    nas30++;
-  }
-  if (40 < ages[i]) {
-    nas40++;
+let b = [];
+for (let i = 0; i < a.length; i++) {
+  if (i % 2 === 0) {
+    b.push(a[i]);
   }
 }
-console.log(nas25 + " hun " + " 25 aas deesh nastai ");
-console.log(nas20 + " hun " + " 20-29 nastai ");
-console.log(nas30 + " hun " + " 30-39 nastai ");
-console.log(nas40 + " hun " + " 40-oos deesh nastai ");
-console.log("20-29 nasnii dundaj nas " + (dundaj20 / nas20).toFixed(0));
-console.log("30-39 nasnii dundaj nas " + (dundaj30 / nas30).toFixed(0));
+for (let i = 0; i < a.length; i++) {
+  if (i % 2 === 0) {
+    a[i] = a[i + 1];
+  }
+}
+// console.log(b);
+// console.log(a);
+
+let towerone = ["Red", "Blue", "Red", "Green"];
+let towertwo = ["Blue", "Green", "Blue", "Red"];
+let towerthree = ["Green", "Blue", "Red", "Green"];
+
+console.log(towerone);
+console.log(towertwo);
+console.log(towerthree);
+
+let odd = [1, 3, 5, 7, 9];
+let even = [2, 4, 6, 8, 10];
+// hamgiin ihiig oloh
+//2 array aa dund nii niiluuleh
+//zuw daraalald oruulah
